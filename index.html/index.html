@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ata</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    color: white;
+    overflow-x: hidden;
+
+    background-image: url('https://i.pinimg.com/736x/81/30/23/8130235617e3f3b3998792cf06323a59.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* overlay */
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* başlıq */
+.header {
+    padding: 40px 15px 10px 15px;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* mətn */
+.subtext {
+    font-size: 14px;
+    font-weight: 400;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    line-height: 1.5;
+    color: #ffffffcc;
+}
+
+/* 🔥 VİDEO TAM ORTADA */
+video {
+    display: block;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 12px;
+}
+
+/* button */
+.button3d {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+}
+
+.button3d:hover {
+    transform: scale(1.05);
+}
+
+/* sosial */
+.socials {
+    display: none;
+    margin-top: 12px;
+}
+
+.socials a {
+    margin: 0 8px;
+}
+
+.socials img {
+    width: 32px;
+}
+
+/* footer */
+.footer {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+}
+
+.footer .line {
+    width: 30px;
+    height: 1px;
+    background-color: white;
+    opacity: 0.6;
+}
+
+.footer-text {
+    white-space: nowrap;
+}
+
+/* mobil */
+@media only screen and (max-width: 480px) {
+    .header {
+        font-size: 20px;
+    }
+
+    .subtext {
+        font-size: 12px;
+    }
+
+    video {
+        width: 95%;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="header">
+ATA – GÜVƏN DEMƏKDİR!
+</div>
+
+<div class="subtext">
+Ata ilə oğul arasında dərin bir bağ vardır; biri həyatın dərslərini öyrədir, digəri isə onları yaşamağa çalışır.
+</div>
+
+<video autoplay muted loop controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="button3d" onclick="showSocials()">
+Sifariş vermək üçün (tıkla)
+</div>
+
+<div class="socials" id="socials">
+    <a href="https://wa.me/994702210610" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+    </a>
+    <a href="https://www.instagram.com/giftframeaz" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg">
+    </a>
+</div>
+
+<div class="footer">
+    <div class="line"></div>
+    <span class="footer-text">GiftFrameaz</span>
+    <div class="line"></div>
+</div>
+
+<script>
+function showSocials() {
+    document.getElementById("socials").style.display = "block";
+}
+</script>
+
+</body>
+</html>
